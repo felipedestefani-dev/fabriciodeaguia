@@ -286,6 +286,9 @@ h1, h2, h3, p { margin: 0; }
   font-size: 14px;
 }
 .credit a { color: #007aff; font-weight: 800; }
+.credit a.credit-logo { display: inline-block; vertical-align: middle; }
+.credit-logo img { display: block; width: auto; height: 18px; }
+.credit-logo:hover { opacity: 0.75; }
 
 .podium {
   display: flex;
